@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="Open WebUI 2026 logo" width="96"></p>
 <h1 align="center">Open WebUI 2026</h1>
 <p align="center">Self-hosted chat interface for Ollama and OpenAI-compatible APIs, with RAG, users, tools and offline use</p>
+<p align="center"><b>Open WebUI 2026 0.14.3 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -119,6 +120,14 @@ In the open-webui volume by default: a SQLite database, uploaded files and the v
 Yes, behind a reverse proxy with TLS. Set WEBUI_SECRET_KEY and the URL variables first, otherwise session cookies break on the second host name.
 
 </details>
+
+<details>
+<summary>Where can I download Open WebUI 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Open WebUI 2026 0.14.3 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: open webui 2026 free download, open webui 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
