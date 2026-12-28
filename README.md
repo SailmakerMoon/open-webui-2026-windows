@@ -1,12 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="Open WebUI 2026 logo" width="96"></p>
 <h1 align="center">Open WebUI 2026</h1>
 <p align="center">Self-hosted chat interface for Ollama and OpenAI-compatible APIs, with RAG, users, tools and offline use</p>
-<p align="center"><b>Open WebUI 2026 0.14.3 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>Open WebUI 2026 0.14.3 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-0.14.3-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -20,33 +22,34 @@ This release adds chat controls behind the plus menu when the footer gets crowde
 
 ## Screenshots
 
-![Open WebUI welcome screen on first launch with sign in and model selection](screenshots/open_webui_welcome.png)
+![Open WebUI welcome screen on first launch with sign in and model selection](screenshots/open-webui-2026-2.png)
 
-![Open WebUI chat view with a local model answering and the sidebar of conversations](screenshots/open_webui_chat.png)
+![Open WebUI chat view with a local model answering and the sidebar of conversations](screenshots/open-webui-2026-1.png)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Ollama and OpenAI APIs:** Local models through Ollama, cloud models through any OpenAI-compatible endpoint. Both show up in the same model picker with per-model settings.
-
 - **Document retrieval:** PDF, DOCX, markdown, text and CSV files are chunked, embedded and searched per knowledge base. The embedding model can be local, which keeps documents on the machine.
-
 - **Web search and citations:** A search provider can be attached to a chat so answers come back with links, and the quoting behaviour is set per model or per prompt.
-
 - **Users and roles:** Accounts with admin, pending and user roles, shared chats and folders, and per-user model access. Useful when the instance serves a small team.
-
 - **Tools and functions:** Python functions run server side as tools the model can call, and pipelines chain prompts, filters and rate limits without modifying the core image.
-
 - **Canvas and artifacts:** Code and documents open in a side canvas with inline editing. 0.14.3 makes large canvas edits faster while the rest of the interface keeps working.
-
 - **Voice and images:** Speech to text, text to speech and image generation work through local engines or APIs, with the microphone button in the composer.
-
 - **Offline deployment:** Once the image and model weights are present the instance runs with no outbound connection, which is the reason most people deploy it in the first place.
 
-## How it works
+## What's new in 0.14.3
+
+- **Ollama and OpenAI APIs**
+- **Document retrieval**
+- **Web search and citations**
+- **Users and roles**
+
+## How to install
 
 1. Install Docker Desktop and confirm docker version answers from PowerShell.
 2. Run docker run -d -p 3000:3000 -v open-webui:/app/backend/data --name open-webui --restart unless-stopped ghcr.io/open-webui/open-webui:main
@@ -136,6 +139,13 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: open webui 2026 · open webui 2026 free download · open webui 2026 full version · open webui 2026 offline installer · open webui 2026 windows 11 · open webui 2026 windows 10 · open webui 2026 setup · open webui 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
