@@ -32,7 +32,6 @@ This release adds chat controls behind the plus menu when the footer gets crowde
 
 ## Features
 
-
 - **Ollama and OpenAI APIs:** Local models through Ollama, cloud models through any OpenAI-compatible endpoint. Both show up in the same model picker with per-model settings.
 - **Document retrieval:** PDF, DOCX, markdown, text and CSV files are chunked, embedded and searched per knowledge base. The embedding model can be local, which keeps documents on the machine.
 - **Web search and citations:** A search provider can be attached to a chat so answers come back with links, and the quoting behaviour is set per model or per prompt.
@@ -131,7 +130,6 @@ Use the download button on this page — it opens the Open WebUI 2026 0.14.3 off
 
 </details>
 
-
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -139,9 +137,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_open-webui-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: open webui 2026 · open webui 2026 free download · open webui 2026 full version · open webui 2026 offline installer · open webui 2026 windows 11 · open webui 2026 windows 10 · open webui 2026 setup · open webui 2026 x64*
 
 ## Credits
 
