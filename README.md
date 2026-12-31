@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_open-webui-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_open-webui-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Open WebUI is a chat front end you host yourself. Version 0.14.3 landed on 18 December 2026 and the project sits past 160k stars on GitHub. It talks to Ollama for local models and to any OpenAI-compatible endpoint for the rest, which means one interface whether the model runs on the laptop or in a data centre.
@@ -27,7 +27,7 @@ This release adds chat controls behind the plus menu when the footer gets crowde
 ![Open WebUI chat view with a local model answering and the sidebar of conversations](screenshots/open-webui-2026-1.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_open-webui-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_open-webui-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -135,7 +135,7 @@ Use the download button on this page — it opens the Open WebUI 2026 0.14.3 off
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_open-webui-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_open-webui-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
