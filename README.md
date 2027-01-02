@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="Open WebUI 2026 logo" width="96"></p>
 <h1 align="center">Open WebUI 2026</h1>
 <p align="center">Self-hosted, offline-first AI chat platform for Ollama, OpenAI-compatible APIs, agents, knowledge bases, tools, voice and image generation</p>
+<p align="center"><b>Open WebUI 2026 0.14.3 — free download for Windows 10 and Windows 11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-Open WebUI License-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -161,6 +162,14 @@ Yes. The v0.14.3 release notes say it contains security fixes that are not liste
 In the open-webui Docker volume mounted at /app/backend/data, or in DATA_DIR for a Python install, including the SQLite database, uploads, vector store and the generated .webui_secret_key. Back up that folder and keep WEBUI_SECRET_KEY fixed: a new key invalidates sessions and signs everyone out. PostgreSQL and S3 can replace the defaults on larger or slim deployments.
 
 </details>
+
+<details>
+<summary>Where can I download Open WebUI 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Open WebUI 2026 0.14.3 offline installer guide for Windows 10 and Windows 11 (x64) with system requirements, screenshots and FAQ. Keywords: open webui 2026 free download, open webui 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
